@@ -1,6 +1,6 @@
 # Nathan Kramm
 
-Cardiac technician in digital health (ECG analysis). I build and test open-source Linux tools with Claude Code.
+Cardiac technician in digital health (ECG analysis). I build and test open-source Omarchy plugins and Linux tools with AI agents.
 
 Releases on X: [@EpistoAI](https://x.com/EpistoAI)
 
