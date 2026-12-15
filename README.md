@@ -2,6 +2,8 @@
 
 Cardiac technician in digital health (ECG analysis). I build and test open-source Linux tools with Claude Code.
 
+Releases on X: [@EpistoAI](https://x.com/EpistoAI)
+
 ## Build guides
 
 - **[I-29 — a back-seat movie player](https://gist.github.com/nathankramm/cfa7a4312d13fe267b94f52a6c79b338)**: one script turns a tablet into a touch-only, offline movie player for kids in the car, with resume, sleep and battery tuned and measured. *Microsoft Surface Go 2 · Ubuntu 26.04 · GNOME 50 · mpv*
